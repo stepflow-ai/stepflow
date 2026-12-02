@@ -47,7 +47,7 @@ dependencies = [
     "typing-extensions>=4.7.1",
     # gRPC dependencies (API client + pull-based worker transport)
     "grpcio>=1.67.0",
-    "protobuf>=5.26.0,<6",
+    "protobuf>=5.26.0,<7",
 ]
 
 [project.urls]
